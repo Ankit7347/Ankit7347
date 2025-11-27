@@ -16,7 +16,7 @@
 
 ### 🌐 Connect With Me  
 <p align="left">
-<a href="YOUR_LINKEDIN_URL" target="blank">
+<a href="https://www.linkedin.com/in/ankit-srivastava-812b72219" target="blank">
    <img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 </p>
