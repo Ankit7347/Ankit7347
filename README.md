@@ -1,16 +1,50 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Ankit Srivastava</h1>
+<h3 align="center">Software Developer | Docker & NodeJS Enthusiast | Problem Solver</h3>
 
-<!--
-**Ankit7347/Ankit7347** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🚀 About Me  
+- 👨‍💻 I’m currently working as a **Software Developer**
+- 📚 Preparing for **GATE 2026**
+- 🛠 Skilled in:
+  - Node.js | MongoDB | SQL
+  - Docker | Nginx | Linux
+  - Cloud & DevOps basics
+- 💡 I love solving problems and building scalable tech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌐 Connect With Me  
+<p align="left">
+<a href="YOUR_LINKEDIN_URL" target="blank">
+   <img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+</p>
+
+---
+
+### 🧰 Languages & Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,mongodb,express,js,ts,docker,nginx,linux,git,github,postman,vscode" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+<a href="">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ankit7347&show_icons=true&theme=react" />
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Ankit7347&theme=react" />
+</a>
+</p>
+
+---
+
+### 🎯 Fun Fact  
+💬 *"I believe consistency beats motivation."*
+
+---
+
+⭐️ **Feel free to explore my repositories and connect with me!**
